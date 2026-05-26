@@ -5,4 +5,4 @@
 
   # Manejo de nueva version del arcivo modificado README.md
 
-  # Se clono y se realizoun cambio en el README.md 
+  # Se clono y se realizo un cambio en el README.md B)
